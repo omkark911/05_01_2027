@@ -131,7 +131,7 @@ body {
 /* Hide the default cursor everywhere while in dark lantern mode */
 body.dark-mode,
 body.dark-mode * {
-  cursor: none !important;
+  /* cursor: none !important; */
 }
 
 /* ==========================================================================

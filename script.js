@@ -1,4 +1,3 @@
-const PagePassKey = "05012027";
 const LETTER_CONTENT = {
   date: "05/01/2027",
   title: "Happiest Birthday, Salu",
@@ -360,7 +359,7 @@ const LETTER_CONTENT = {
 
   accessForm.addEventListener("submit", (event) => {
     event.preventDefault();
-    if (accessCode.value !== PagePassKey) {
+    if (accessCode.value !== "05012027") {
       accessError.textContent = "That code did not open the page. Try again.";
       accessError.hidden = false;
       accessCode.select();

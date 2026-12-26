@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happiest Birthday, Salu</title>
+
+    <!-- Tailwind CSS for responsive layout utilities -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Classic Vintage Typography from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=IM+Fell+English:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="dark-mode">
+    <section
+      class="access-gate"
+      id="accessGate"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="accessTitle"
+    >
+      <div class="access-card">
+        <p class="access-kicker">A NIGHT WE'LL ALWAYS KEEP</p>
+        <div class="access-heart" aria-hidden="true">♥</div>
+        <h1 id="accessTitle">A little key<br /><em>for us.</em></h1>
+        <p class="access-copy">Enter the code to revisit our little world.</p>
+        <form class="access-form" id="accessForm">
+          <label for="accessCode">Our code</label>
+          <input
+            id="accessCode"
+            name="code"
+            type="password"
+            inputmode="numeric"
+            autocomplete="off"
+            maxlength="6"
+            pattern="[0-9]{6}"
+            required
+          />
+          <p class="access-hint">Hint: <span>use 27</span></p>
+          <p
+            class="access-error"
+            id="accessError"
+            role="alert"
+            aria-live="polite"
+            hidden
+          ></p>
+          <button class="access-button" type="submit">
+            Unlock the memories <span aria-hidden="true">↗</span>
+          </button>
+        </form>
+      </div>
+    </section>
+    <!-- ======================================================================
+         VINTAGE PARCHMENT PAGE (Revealed only by the lantern or full light)
+         ====================================================================== -->
+    <main class="parchment-backdrop">
+      <article class="parchment-sheet" aria-label="Vintage Parchment Letter">
+        <!-- Paper grain texture -->
+        <div class="parchment-grain" aria-hidden="true"></div>
+
+        <!-- Ornamental Frame -->
+        <div class="parchment-frame">
+          <!-- Four Vintage SVG Corner Flourishes -->
+          <svg
+            class="corner-flourish corner-tl"
+            viewBox="0 0 60 60"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M4 56V14C4 8.5 8.5 4 14 4H56"
+              stroke="currentColor"
+              stroke-width="1.6"
+            />
+            <path
+              d="M10 42V18C10 13.5 13.5 10 18 10H42"
+              stroke="currentColor"
+              stroke-width="1"
+              stroke-dasharray="2 3"
+            />
+            <circle cx="14" cy="14" r="3" fill="currentColor" />
+            <path
+              d="M18 18C24 18 26 12 32 12"
+              stroke="currentColor"
+              stroke-width="1.2"
+            />
+            <path
+              d="M18 18C18 24 12 26 12 32"
+              stroke="currentColor"
+              stroke-width="1.2"
+            />
+          </svg>
+          <svg
+            class="corner-flourish corner-tr"
+            viewBox="0 0 60 60"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M4 56V14C4 8.5 8.5 4 14 4H56"
+              stroke="currentColor"
+              stroke-width="1.6"
+            />
+            <path
+              d="M10 42V18C10 13.5 13.5 10 18 10H42"
+              stroke="currentColor"
+              stroke-width="1"
+              stroke-dasharray="2 3"
+            />
+            <circle cx="14" cy="14" r="3" fill="currentColor" />
+            <path
+              d="M18 18C24 18 26 12 32 12"
+              stroke="currentColor"
+              stroke-width="1.2"
+            />
+            <path
+              d="M18 18C18 24 12 26 12 32"
+              stroke="currentColor"
+              stroke-width="1.2"
+            />
+          </svg>
+          <svg
+            class="corner-flourish corner-bl"
+            viewBox="0 0 60 60"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M4 56V14C4 8.5 8.5 4 14 4H56"
+              stroke="currentColor"
+              stroke-width="1.6"
+            />
+            <path
+              d="M10 42V18C10 13.5 13.5 10 18 10H42"
+              stroke="currentColor"
+              stroke-width="1"
+              stroke-dasharray="2 3"
+            />
+            <circle cx="14" cy="14" r="3" fill="currentColor" />
+            <path
+              d="M18 18C24 18 26 12 32 12"
+              stroke="currentColor"
+              stroke-width="1.2"
+            />
+            <path
+              d="M18 18C18 24 12 26 12 32"
+              stroke="currentColor"
+              stroke-width="1.2"
+            />
+          </svg>
+          <svg
+            class="corner-flourish corner-br"
+            viewBox="0 0 60 60"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M4 56V14C4 8.5 8.5 4 14 4H56"
+              stroke="currentColor"
+              stroke-width="1.6"
+            />
+            <path
+              d="M10 42V18C10 13.5 13.5 10 18 10H42"
+              stroke="currentColor"
+              stroke-width="1"
+              stroke-dasharray="2 3"
+            />
+            <circle cx="14" cy="14" r="3" fill="currentColor" />
+            <path
+              d="M18 18C24 18 26 12 32 12"
+              stroke="currentColor"
+              stroke-width="1.2"
+            />
+            <path
+              d="M18 18C18 24 12 26 12 32"
+              stroke="currentColor"
+              stroke-width="1.2"
+            />
+          </svg>
+
+          <!-- Letter Header -->
+          <header class="text-center mb-8 sm:mb-10">
+            <p
+              id="letter-date"
+              class="font-fell italic text-base sm:text-lg tracking-widest text-[#5c3d24] mb-3"
+            ></p>
+            <h1
+              id="letter-title"
+              class="font-ornate text-2xl sm:text-4xl text-[#2b180b] tracking-wide leading-snug mb-5"
+            ></h1>
+            <!-- Vintage Ornamental Divider -->
+            <div
+              class="flex items-center justify-center gap-3 opacity-70"
+              aria-hidden="true"
+            >
+              <span
+                class="h-[1px] w-16 sm:w-24 bg-gradient-to-r from-transparent to-[#5c3d24]"
+              ></span>
+              <svg width="24" height="14" viewBox="0 0 24 14" fill="none">
+                <path d="M12 1L15 7L12 13L9 7L12 1Z" fill="#5c3d24" />
+                <circle cx="4" cy="7" r="1.5" fill="#5c3d24" />
+                <circle cx="20" cy="7" r="1.5" fill="#5c3d24" />
+              </svg>
+              <span
+                class="h-[1px] w-16 sm:w-24 bg-gradient-to-l from-transparent to-[#5c3d24]"
+              ></span>
+            </div>
+          </header>
+
+          <!-- Salutation -->
+          <p
+            id="letter-salutation"
+            class="font-fell italic text-xl sm:text-2xl text-[#3b2313] mb-6"
+          ></p>
+
+          <!-- Dynamic Letter Body Paragraphs -->
+          <section id="letter-body" class="letter-body"></section>
+
+          <!-- Closing & Signature -->
+          <footer class="mt-10 pt-4">
+            <p
+              id="letter-closing"
+              class="font-fell italic text-xl text-[#3b2313] mb-2"
+            ></p>
+            <p
+              id="letter-signature"
+              class="font-ornate text-xl sm:text-2xl text-[#2a1609] tracking-wider"
+            ></p>
+            <p
+              id="letter-postscript"
+              class="font-fell italic text-base sm:text-lg text-[#5c3d24] mt-6 border-t border-[#5c3d24]/25 pt-4"
+            ></p>
+          </footer>
+
+          <!-- Hidden Bottom Button to Illuminate / Darken the Page -->
+          <div
+            class="mt-14 pt-6 flex flex-col items-center justify-center text-center"
+          >
+            <button
+              id="illuminate-btn"
+              type="button"
+              class="illuminate-btn"
+              aria-pressed="false"
+            >
+              <!-- Small flame / sun icon -->
+              <svg
+                id="btn-icon"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M12 2c0 4-4 6-4 10a4 4 0 0 0 8 0c0-4-4-6-4-10z" />
+                <path d="M12 12v4" />
+              </svg>
+              <span id="btn-label">Illuminate the Page</span>
+            </button>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <!-- ======================================================================
+         PITCH-BLACK DARKNESS OVERLAY (Dynamic radial lantern spotlight)
+         ====================================================================== -->
+    <div id="darkness-overlay" aria-hidden="true"></div>
+
+    <!-- ======================================================================
+         FLOATING GOLDEN EMBER / DUST PARTICLES CANVAS
+         ====================================================================== -->
+    <canvas id="ember-canvas" aria-hidden="true"></canvas>
+
+    <!-- ======================================================================
+         CUSTOM ANIMATED ANTIQUE LANTERN CURSOR (SVG)
+         ====================================================================== -->
+    <div id="lantern-cursor" aria-hidden="true">
+      <svg
+        viewBox="0 0 68 92"
+        width="68"
+        height="92"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <defs>
+          <radialGradient id="flameHaloGrad" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#fff3b0" stop-opacity="0.95" />
+            <stop offset="35%" stop-color="#ffb347" stop-opacity="0.55" />
+            <stop offset="70%" stop-color="#d96b1f" stop-opacity="0.18" />
+            <stop offset="100%" stop-color="#d96b1f" stop-opacity="0" />
+          </radialGradient>
+          <linearGradient id="brassMetal" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#2b1e12" />
+            <stop offset="35%" stop-color="#7c5b34" />
+            <stop offset="55%" stop-color="#b48a4e" />
+            <stop offset="80%" stop-color="#4e371f" />
+            <stop offset="100%" stop-color="#1f150c" />
+          </linearGradient>
+          <linearGradient id="glassTint" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#fff5d6" stop-opacity="0.32" />
+            <stop offset="50%" stop-color="#ffbe5c" stop-opacity="0.14" />
+            <stop offset="100%" stop-color="#a1551a" stop-opacity="0.22" />
+          </linearGradient>
+        </defs>
+
+        <!-- Soft Warm Glow Halo behind the glass -->
+        <circle
+          class="lantern-halo"
+          cx="34"
+          cy="52"
+          r="28"
+          fill="url(#flameHaloGrad)"
+        />
+
+        <!-- Top Carrying Ring -->
+        <circle
+          cx="34"
+          cy="11"
+          r="6"
+          stroke="url(#brassMetal)"
+          stroke-width="2.5"
+        />
+        <rect
+          x="31.5"
+          y="16"
+          width="5"
+          height="4"
+          rx="1"
+          fill="url(#brassMetal)"
+        />
+
+        <!-- Vented Lantern Dome Cap -->
+        <path
+          d="M20 29C20 22 26 19 34 19C42 19 48 22 48 29H20Z"
+          fill="url(#brassMetal)"
+          stroke="#1b120a"
+          stroke-width="1"
+        />
+        <rect
+          x="16"
+          y="29"
+          width="36"
+          height="4.5"
+          rx="2"
+          fill="url(#brassMetal)"
+          stroke="#1b120a"
+          stroke-width="1"
+        />
+
+        <!-- Glass Chamber -->
+        <path
+          d="M21 33.5H47L44.5 67H23.5L21 33.5Z"
+          fill="url(#glassTint)"
+          stroke="#5c4022"
+          stroke-width="1"
+        />
+
+        <!-- Flickering Candle / Oil Flame -->
+        <g class="lantern-flame-group">
+          <!-- Outer orange flame -->
+          <path
+            d="M34 40C34 40 40 48.5 40 54C40 57.5 37.3 60 34 60C30.7 60 28 57.5 28 54C28 48.5 34 40 34 40Z"
+            fill="#ff8c24"
+          />
+          <!-- Middle golden flame -->
+          <path
+            d="M34 44.5C34 44.5 37.8 50.5 37.8 54.5C37.8 57 36.1 58.8 34 58.8C31.9 58.8 30.2 57 30.2 54.5C30.2 50.5 34 44.5 34 44.5Z"
+            fill="#ffd15c"
+          />
+          <!-- Bright white-gold core -->
+          <ellipse cx="34" cy="55.2" rx="2" ry="3.2" fill="#fffbe6" />
+        </g>
+
+        <!-- Candle Wick & Brass Burner -->
+        <rect x="33.2" y="59" width="1.6" height="3.5" fill="#2b190d" />
+        <rect
+          x="29"
+          y="62.5"
+          width="10"
+          height="4.5"
+          rx="1.5"
+          fill="url(#brassMetal)"
+        />
+
+        <!-- Iron Cage Ribs over Glass -->
+        <line
+          x1="25"
+          y1="33.5"
+          x2="26.5"
+          y2="67"
+          stroke="#24170d"
+          stroke-width="1.6"
+        />
+        <line
+          x1="43"
+          y1="33.5"
+          x2="41.5"
+          y2="67"
+          stroke="#24170d"
+          stroke-width="1.6"
+        />
+        <line
+          x1="21.8"
+          y1="50"
+          x2="46.2"
+          y2="50"
+          stroke="#24170d"
+          stroke-width="1.1"
+          stroke-opacity="0.75"
+        />
+
+        <!-- Lantern Base & Pedestal -->
+        <rect
+          x="17"
+          y="67"
+          width="34"
+          height="5"
+          rx="2"
+          fill="url(#brassMetal)"
+          stroke="#1b120a"
+          stroke-width="1"
+        />
+        <path
+          d="M20 72H48L51 78.5H17L20 72Z"
+          fill="url(#brassMetal)"
+          stroke="#1b120a"
+          stroke-width="1"
+        />
+        <rect x="15" y="78.5" width="38" height="3.5" rx="1.5" fill="#23160c" />
+      </svg>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

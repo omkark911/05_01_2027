@@ -6,6 +6,11 @@
   --parchment-light: #efe2c6;
   --parchment-mid: #dfcaa0;
   --parchment-dark: #bfa06e;
+  --cream: #f5ebdc;
+  --gold: #e8b97b;
+  --gold-bright: #f6d5a5;
+  --serif: "Cormorant Garamond", Georgia, serif;
+  --sans: system-ui, -apple-system, sans-serif;
 }
 
 .access-gate {
@@ -45,6 +50,7 @@
 }
 .access-card h1 {
   margin: 12px 0;
+  color: var(--cream);
   font: 500 clamp(48px, 12vw, 66px)/0.98 var(--serif);
   letter-spacing: -0.045em;
 }
